@@ -141,8 +141,9 @@ public class BExprCorruptedTest extends VmTestContext {
     @Test
     void root_with_two_data_hashes() throws Exception {
       obj_root_with_two_data_hashes(
-          bIntArrayType(), hashedDb().writeHashChain(), (Hash hash) -> ((BArray) dbGet(hash))
-              .elements(BInt.class));
+          bIntArrayType(),
+          hashedDb().writeHashChain(),
+          (Hash hash) -> ((BArray) dbGet(hash)).elements(BInt.class));
     }
 
     @Test
@@ -219,8 +220,9 @@ public class BExprCorruptedTest extends VmTestContext {
     @Test
     void root_with_two_data_hashes() throws Exception {
       obj_root_with_two_data_hashes(
-          bBlobType(), hashedDb().writeByte((byte) 1), (Hash hash) -> ((BBlob) dbGet(hash))
-              .source());
+          bBlobType(),
+          hashedDb().writeByte((byte) 1),
+          (Hash hash) -> ((BBlob) dbGet(hash)).source());
     }
 
     @Test
@@ -251,8 +253,9 @@ public class BExprCorruptedTest extends VmTestContext {
     @Test
     void root_with_two_data_hashes() throws Exception {
       obj_root_with_two_data_hashes(
-          bBoolType(), hashedDb().writeBoolean(true), (Hash hash) -> ((BBool) dbGet(hash))
-              .toJavaBoolean());
+          bBoolType(),
+          hashedDb().writeBoolean(true),
+          (Hash hash) -> ((BBool) dbGet(hash)).toJavaBoolean());
     }
 
     @Test
@@ -1031,8 +1034,9 @@ public class BExprCorruptedTest extends VmTestContext {
     @Test
     void root_with_two_data_hashes() throws Exception {
       obj_root_with_two_data_hashes(
-          bIntType(), hashedDb().writeByte((byte) 1), (Hash hash) -> ((BInt) dbGet(hash))
-              .toJavaBigInteger());
+          bIntType(),
+          hashedDb().writeByte((byte) 1),
+          (Hash hash) -> ((BInt) dbGet(hash)).toJavaBigInteger());
     }
 
     @Test
@@ -1481,8 +1485,9 @@ public class BExprCorruptedTest extends VmTestContext {
       var expr2 = bInt(2);
       var dataHash = hash(hash(expr1), hash(expr2));
       obj_root_with_two_data_hashes(
-          bConstructArrayKind(), dataHash, (Hash hash) -> ((BConstructArray) dbGet(hash))
-              .elements());
+          bConstructArrayKind(),
+          dataHash,
+          (Hash hash) -> ((BConstructArray) dbGet(hash)).elements());
     }
 
     @Test
@@ -1779,8 +1784,9 @@ public class BExprCorruptedTest extends VmTestContext {
     @Test
     void root_with_two_data_hashes() throws Exception {
       obj_root_with_two_data_hashes(
-          bStringType(), hashedDb().writeBoolean(true), (Hash hash) -> ((BString) dbGet(hash))
-              .toJavaString());
+          bStringType(),
+          hashedDb().writeBoolean(true),
+          (Hash hash) -> ((BString) dbGet(hash)).toJavaString());
     }
 
     @Test
@@ -1819,8 +1825,9 @@ public class BExprCorruptedTest extends VmTestContext {
     @Test
     void root_with_two_data_hashes() throws Exception {
       obj_root_with_two_data_hashes(
-          bPersonType(), hashedDb().writeBoolean(true), (Hash hash) -> ((BTuple) dbGet(hash))
-              .get(0));
+          bPersonType(),
+          hashedDb().writeBoolean(true),
+          (Hash hash) -> ((BTuple) dbGet(hash)).get(0));
     }
 
     @Test

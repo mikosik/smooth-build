@@ -3,7 +3,7 @@ spotless = "8.12.0"
 errorprone-plugin = "5.2.0"
 errorprone-core = "2.53.0"
 nullaway = "0.14.4"
-palantir = "2.83.0"
+palantir = "2.102.0"
 
 [libraries]
 errorprone-core = { group = "com.google.errorprone", name = "error_prone_core", version.ref = "errorprone-core" }

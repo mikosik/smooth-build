@@ -994,8 +994,9 @@ public class BEvaluateTaskTest extends VmTestContext {
 
   private static void assertReportsContains(
       List<Report> reports, Level level, String messagePrefix) {
-    var contains = reports.stream().anyMatch(r -> r.logs()
-        .anyMatches(l -> l.level() == level && l.message().startsWith(messagePrefix)));
+    var contains = reports.stream()
+        .anyMatch(r ->
+            r.logs().anyMatches(l -> l.level() == level && l.message().startsWith(messagePrefix)));
     assertWithMessage(reports.toString()).that(contains).isTrue();
   }
 

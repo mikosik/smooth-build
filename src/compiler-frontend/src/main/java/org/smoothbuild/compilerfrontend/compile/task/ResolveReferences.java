@@ -60,11 +60,13 @@ public class ResolveReferences implements Task1<PModule, PModule> {
     @Override
     public void visitItem(PItem pItem) throws RuntimeException {
       super.visitItem(pItem);
-      pItem.defaultValue().ifPresent(dv -> scope()
-          .referenceables()
-          .find(dv.fqn())
-          .ifOk(referenced -> dv.setReferenced((PolyEvaluable) referenced))
-          .ifErr(e -> logger.log(compileError(dv, e))));
+      pItem
+          .defaultValue()
+          .ifPresent(dv -> scope()
+              .referenceables()
+              .find(dv.fqn())
+              .ifOk(referenced -> dv.setReferenced((PolyEvaluable) referenced))
+              .ifErr(e -> logger.log(compileError(dv, e))));
     }
 
     @Override

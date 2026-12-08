@@ -249,9 +249,12 @@ public class BRefInlinerTest extends VmTestContext {
 
     @Test
     void fold_folder() throws Exception {
-      assertReferenceInliningReplacesReference(3, bInt(0), r -> provide()
-          .bytecodeFactory()
-          .fold(bArray(bInt()), bInt(), bLambda(list(bIntType(), bIntType()), r)));
+      assertReferenceInliningReplacesReference(
+          3,
+          bInt(0),
+          r -> provide()
+              .bytecodeFactory()
+              .fold(bArray(bInt()), bInt(), bLambda(list(bIntType(), bIntType()), r)));
     }
 
     @Test

@@ -58,13 +58,12 @@ public class GenerateFqns implements Task1<PModule, PModule> {
 
     @Override
     public void visit(PContainer pContainer) {
-      var name =
-          switch (pContainer) {
-            case PLambda pLambda -> nameOf(pLambda);
-            case PModule _, PPolyEvaluable _ -> Result.<Name>err("");
-            case PNamedEvaluable pNamedEvaluable -> nameOf(pNamedEvaluable);
-            case PStruct pStruct -> nameOf(pStruct);
-          };
+      var name = switch (pContainer) {
+        case PLambda pLambda -> nameOf(pLambda);
+        case PModule _, PPolyEvaluable _ -> Result.<Name>err("");
+        case PNamedEvaluable pNamedEvaluable -> nameOf(pNamedEvaluable);
+        case PStruct pStruct -> nameOf(pStruct);
+      };
 
       var oldFqn = fqn;
       try {

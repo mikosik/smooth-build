@@ -43,10 +43,12 @@ public class PathArgValidatorTest extends VmTestContext {
     Path name = validatedProjectPath(provide().container(), "name", bString(path));
     assertThat(name).isNull();
     var elements = provide().container().messages().elements(BTuple.class);
-    elements.map(e -> storedLogMessage(e).toJavaString()).forEach(t -> assertThat(t)
-        .startsWith("Param `name` has illegal value."));
-    elements.map(e -> storedLogLevel(e).toJavaString()).forEach(s -> assertThat(s)
-        .startsWith(ERROR.name()));
+    elements
+        .map(e -> storedLogMessage(e).toJavaString())
+        .forEach(t -> assertThat(t).startsWith("Param `name` has illegal value."));
+    elements
+        .map(e -> storedLogLevel(e).toJavaString())
+        .forEach(s -> assertThat(s).startsWith(ERROR.name()));
   }
 
   public static Stream<String> listOfInvalidProjectPaths() {
