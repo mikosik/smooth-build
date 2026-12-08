@@ -3,6 +3,7 @@
 /.gradle/
 /src/*/build/
 /build
+/src/build
 
 # intellij - user specific stuff
 .idea/**/workspace.xml
