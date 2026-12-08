@@ -16,6 +16,6 @@ public abstract class AbstractPromise<T> implements Promise<T> {
 
   @Override
   public int hashCode() {
-    return Objects.hash(toMaybe());
+    return Objects.hashCode(toMaybe());
   }
 }

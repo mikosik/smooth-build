@@ -146,7 +146,7 @@ public class NList<E extends HasName> extends AbstractList<E> {
 
   @Override
   public int hashCode() {
-    return Objects.hash(list());
+    return Objects.hashCode(list());
   }
 
   @Override

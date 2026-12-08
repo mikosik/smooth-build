@@ -137,7 +137,7 @@ public abstract sealed class Maybe<E> permits Some, None {
 
     @Override
     public int hashCode() {
-      return Objects.hash(element);
+      return Objects.hashCode(element);
     }
 
     @Override

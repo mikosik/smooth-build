@@ -389,7 +389,8 @@ public class ListTest {
       var jdkList = list(1, 2, 3).asJdkList();
       assertCall(() -> jdkList.add(1)).throwsException(UnsupportedOperationException.class);
       assertCall(() -> jdkList.set(0, 2)).throwsException(UnsupportedOperationException.class);
-      assertCall(() -> jdkList.remove(1)).throwsException(UnsupportedOperationException.class);
+      assertCall(() -> jdkList.remove(/* index */ 1))
+          .throwsException(UnsupportedOperationException.class);
       assertCall(() -> jdkList.clear()).throwsException(UnsupportedOperationException.class);
       assertCall(() -> jdkList.addAll(asList(4, 5)))
           .throwsException(UnsupportedOperationException.class);

@@ -140,7 +140,7 @@ public sealed interface Result<R> permits Err, Ok {
 
     @Override
     public int hashCode() {
-      return Objects.hash(value);
+      return Objects.hashCode(value);
     }
 
     @Override
@@ -238,7 +238,7 @@ public sealed interface Result<R> permits Err, Ok {
 
     @Override
     public int hashCode() {
-      return Objects.hash(message);
+      return Objects.hashCode(message);
     }
 
     @Override

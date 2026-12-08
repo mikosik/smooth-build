@@ -44,6 +44,6 @@ public final class STupleType extends SType {
 
   @Override
   public int hashCode() {
-    return Objects.hash(elements);
+    return Objects.hashCode(elements);
   }
 }

@@ -138,7 +138,7 @@ public abstract sealed class SType
 
   @Override
   public int hashCode() {
-    return Objects.hash(specifier());
+    return Objects.hashCode(specifier());
   }
 
   @Override
