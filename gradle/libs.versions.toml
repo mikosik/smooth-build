@@ -10,7 +10,7 @@ errorprone-core = { group = "com.google.errorprone", name = "error_prone_core", 
 nullaway = { group = "com.uber.nullaway", name = "nullaway", version.ref = "nullaway" }
 antlr4 = "org.antlr:antlr4:4.13.2"
 antlr4-runtime = "org.antlr:antlr4-runtime:4.13.2"
-guava = "com.google.guava:guava:33.5.0-jre"
+guava = "com.google.guava:guava:33.8.0-jre"
 jspecify = "org.jspecify:jspecify:1.0.0"
 dagger = "com.google.dagger:dagger:2.59.2"
 dagger-compiler = "com.google.dagger:dagger-compiler:2.59.2"
